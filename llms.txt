@@ -1,0 +1,14 @@
+# vat-return
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [vat-return](https://docs.rs/vat-return): v?, 
+
+## Docs
+
+- [vat-return site](https://vat-return.wyattau.com/)
+- [Source](https://github.com/WyattAu/vat-return)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
