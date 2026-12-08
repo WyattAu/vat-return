@@ -1,10 +1,10 @@
 # vat-return
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> VAT return boxes from AR invoices and AP bills: deductible-only input tax, per-currency, tax-point filtered. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [vat-return](https://docs.rs/vat-return): v?, 
+- [vat-return](https://docs.rs/vat-return): v0.1.11, VAT return boxes from AR invoices and AP bills: deductible-only input tax, per-currency, tax-point filtered
 
 ## Docs
 
