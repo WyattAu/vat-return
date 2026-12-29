@@ -5,6 +5,13 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ## [Unreleased]
 
+## [0.1.13] - 2026-12-27
+
+### Changed
+
+- invoice-kit dependency pinned to =2.0.1 (carries double-entry =0.1.2; completes the money-family pin train chain).
+
+
 ## [0.1.12] - 2026-12-27
 
 ### Changed
