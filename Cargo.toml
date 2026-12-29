@@ -1,6 +1,6 @@
 [package]
 name = "vat-return"
-version = "0.1.11"
+version = "0.1.12"
 edition = "2024"
 rust-version = "1.85"
 description = "VAT return boxes from AR invoices and AP bills: deductible-only input tax, per-currency, tax-point filtered"
@@ -10,7 +10,7 @@ keywords = ["vat", "accounting", "tax", "finance"]
 categories = ["finance"]
 
 [dev-dependencies]
-double-entry = "=0.1.1"
+double-entry = "=0.1.2"
 
 [dependencies]
 vat-rules = "=0.1.1"
