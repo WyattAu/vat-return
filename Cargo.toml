@@ -15,7 +15,7 @@ double-entry = "=0.1.2"
 [dependencies]
 vat-rules = "=0.1.1"
 invoice-kit = "=2.0.1"
-ap-kit = "=0.1.5"
+ap-kit = "=0.1.6"
 
 [lints.clippy]
 unwrap_used = "deny"

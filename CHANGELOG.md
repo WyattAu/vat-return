@@ -4,6 +4,10 @@ All notable changes to this project are documented here. Format: [Keep a
 Changelog](https://keepachangelog.com/); versions follow [semver](https://semver.org).
 
 ## [Unreleased]
+### Fixed
+
+- ap-kit dependency pinned to =0.1.6 (carries double-entry =0.1.2; the 0.1.12 release missed this second pin).
+
 
 ## [0.1.13] - 2026-12-27
 
